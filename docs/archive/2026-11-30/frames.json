@@ -6,7 +6,12 @@
   "2a603ae27f4b13b4",
   "18d80256b917aedc",
   "7f5a28f92ae037e0",
-  "6eb9224a807b0ba3"
+  "6eb9224a807b0ba3",
+  "58985ff3ad90a7d4",
+  "f47811d1270e88de",
+  "a0bec7cb580658b3",
+  "4a6079977ce159ee",
+  "d0ca7d7e3035c395"
  ],
  "frames": [
   {
@@ -64,6 +69,46 @@
    "img": "frames/011016_006.png",
    "slot": "01:00",
    "estimated": false
+  },
+  {
+   "h": "58985ff3ad90a7d4",
+   "t_utc": "2026-11-29 19:51:02Z",
+   "t_ist": "2026-11-30 01:21 IST",
+   "img": "frames/012102_007.png",
+   "slot": "01:00",
+   "estimated": false
+  },
+  {
+   "h": "f47811d1270e88de",
+   "t_utc": "2026-11-29 20:01:00Z",
+   "t_ist": "2026-11-30 01:31 IST",
+   "img": "frames/013100_008.png",
+   "slot": "01:30",
+   "estimated": false
+  },
+  {
+   "h": "a0bec7cb580658b3",
+   "t_utc": "2026-11-29 20:10:55Z",
+   "t_ist": "2026-11-30 01:40 IST",
+   "img": "frames/014055_009.png",
+   "slot": "01:30",
+   "estimated": false
+  },
+  {
+   "h": "4a6079977ce159ee",
+   "t_utc": "2026-11-29 20:19:56Z",
+   "t_ist": "2026-11-30 01:49 IST",
+   "img": "frames/014956_010.png",
+   "slot": "01:30",
+   "estimated": false
+  },
+  {
+   "h": "d0ca7d7e3035c395",
+   "t_utc": "2026-11-29 20:41:57Z",
+   "t_ist": "2026-11-30 02:11 IST",
+   "img": "frames/021157_011.png",
+   "slot": "02:00",
+   "estimated": false
   }
  ],
  "slots": [
@@ -84,17 +129,30 @@
    "time": "01:10",
    "img": "frames/011016_006.png",
    "estimated": false
+  },
+  {
+   "slot": "01:30",
+   "time": "01:31",
+   "img": "frames/013100_008.png",
+   "estimated": false
+  },
+  {
+   "slot": "02:00",
+   "time": "02:11",
+   "img": "frames/021157_011.png",
+   "estimated": false
   }
  ],
  "stats": {
-  "snapshots": 2,
-  "decoded_total": 38,
-  "unique_frames": 7,
-  "dupes_dropped": 8
+  "snapshots": 3,
+  "decoded_total": 57,
+  "unique_frames": 12,
+  "dupes_dropped": 18
  },
  "blob_shas": [
   "01d0fb16c1980ffd1bc239c6615d467b04975563953cee116928ff8a35671808",
-  "576ac2628b1f93234a8a57cf72bf4e91c1231328be5cfda4c7115c8da77ac735"
+  "576ac2628b1f93234a8a57cf72bf4e91c1231328be5cfda4c7115c8da77ac735",
+  "a3306fe025919dea7d3186de3005c01345202ba4007d5c7e2864577b2f2f4326"
  ],
  "ocr_v": 3,
  "ocr": {
@@ -118,6 +176,21 @@
   },
   "6eb9224a807b0ba3": {
    "t_utc": "2026-11-29 19:40:16Z"
+  },
+  "58985ff3ad90a7d4": {
+   "t_utc": "2026-11-29 19:51:02Z"
+  },
+  "f47811d1270e88de": {
+   "t_utc": "2026-11-29 20:01:00Z"
+  },
+  "a0bec7cb580658b3": {
+   "t_utc": "2026-11-29 20:10:55Z"
+  },
+  "4a6079977ce159ee": {
+   "t_utc": "2026-11-29 20:19:56Z"
+  },
+  "d0ca7d7e3035c395": {
+   "t_utc": "2026-11-29 20:41:57Z"
   }
  }
 }

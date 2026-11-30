@@ -1,6 +1,12 @@
 {
  "hashes": [
-  "8af883067a9a22e2"
+  "8af883067a9a22e2",
+  "717692c6cfff0d23",
+  "9b44e7f047d50af7",
+  "3635527051c8a56b",
+  "196ed20c393951d2",
+  "0b5ad38c4e41d349",
+  "113e0976ac59651a"
  ],
  "frames": [
   {
@@ -10,6 +16,54 @@
    "img": "frames/000848_000.png",
    "slot": "00:00",
    "estimated": false
+  },
+  {
+   "h": "717692c6cfff0d23",
+   "t_utc": "2026-11-30 18:50:25Z",
+   "t_ist": "2026-12-01 00:20 IST",
+   "img": "frames/002025_001.png",
+   "slot": "00:00",
+   "estimated": false
+  },
+  {
+   "h": "9b44e7f047d50af7",
+   "t_utc": "2026-11-30 19:02:03Z",
+   "t_ist": "2026-12-01 00:32 IST",
+   "img": "frames/003203_002.png",
+   "slot": "00:30",
+   "estimated": false
+  },
+  {
+   "h": "3635527051c8a56b",
+   "t_utc": "2026-11-30 19:13:54Z",
+   "t_ist": "2026-12-01 00:43 IST",
+   "img": "frames/004354_003.png",
+   "slot": "00:30",
+   "estimated": false
+  },
+  {
+   "h": "196ed20c393951d2",
+   "t_utc": "2026-11-30 19:25:32Z",
+   "t_ist": "2026-12-01 00:55 IST",
+   "img": "frames/005532_004.png",
+   "slot": "00:30",
+   "estimated": false
+  },
+  {
+   "h": "0b5ad38c4e41d349",
+   "t_utc": "2026-11-30 19:35:49Z",
+   "t_ist": "2026-12-01 01:05 IST",
+   "img": "frames/010549_005.png",
+   "slot": "01:00",
+   "estimated": false
+  },
+  {
+   "h": "113e0976ac59651a",
+   "t_utc": "2026-11-30 19:46:38Z",
+   "t_ist": "2026-12-01 01:16 IST",
+   "img": "frames/011638_006.png",
+   "slot": "01:00",
+   "estimated": false
   }
  ],
  "slots": [
@@ -18,21 +72,52 @@
    "time": "00:08",
    "img": "frames/000848_000.png",
    "estimated": false
+  },
+  {
+   "slot": "00:30",
+   "time": "00:32",
+   "img": "frames/003203_002.png",
+   "estimated": false
+  },
+  {
+   "slot": "01:00",
+   "time": "01:05",
+   "img": "frames/010549_005.png",
+   "estimated": false
   }
  ],
  "stats": {
-  "snapshots": 1,
-  "decoded_total": 19,
-  "unique_frames": 1,
-  "dupes_dropped": 4
+  "snapshots": 2,
+  "decoded_total": 38,
+  "unique_frames": 7,
+  "dupes_dropped": 7
  },
  "blob_shas": [
-  "75ad00787e3e1384bbe0b58acd242224be93af8d70873e4ac55fbd842b077089"
+  "75ad00787e3e1384bbe0b58acd242224be93af8d70873e4ac55fbd842b077089",
+  "2120aeb1c268eb7786d1eaefc07b706369ebced9018367416381e152664b76b2"
  ],
  "ocr_v": 3,
  "ocr": {
   "8af883067a9a22e2": {
    "t_utc": "2026-11-30 18:38:48Z"
+  },
+  "717692c6cfff0d23": {
+   "t_utc": "2026-11-30 18:50:25Z"
+  },
+  "9b44e7f047d50af7": {
+   "t_utc": "2026-11-30 19:02:03Z"
+  },
+  "3635527051c8a56b": {
+   "t_utc": "2026-11-30 19:13:54Z"
+  },
+  "196ed20c393951d2": {
+   "t_utc": "2026-11-30 19:25:32Z"
+  },
+  "0b5ad38c4e41d349": {
+   "t_utc": "2026-11-30 19:35:49Z"
+  },
+  "113e0976ac59651a": {
+   "t_utc": "2026-11-30 19:46:38Z"
   }
  }
 }

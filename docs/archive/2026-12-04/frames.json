@@ -89,7 +89,10 @@
   "eb731770c536e8f5",
   "959f1c9408599924",
   "05ddabac9b415ae9",
-  "db6873e266155815"
+  "db6873e266155815",
+  "6e066dc56f13a075",
+  "41e73ea18c0278c0",
+  "f866d586e60018c6"
  ],
  "frames": [
   {
@@ -811,6 +814,30 @@
    "img": "frames/231227_089.png",
    "slot": "23:00",
    "estimated": false
+  },
+  {
+   "h": "6e066dc56f13a075",
+   "t_utc": "2026-12-04 18:02:27Z",
+   "t_ist": "2026-12-04 23:32 IST",
+   "img": "frames/233227_090.png",
+   "slot": "23:30",
+   "estimated": false
+  },
+  {
+   "h": "41e73ea18c0278c0",
+   "t_utc": "2026-12-04 18:12:27Z",
+   "t_ist": "2026-12-04 23:42 IST",
+   "img": "frames/234227_091.png",
+   "slot": "23:30",
+   "estimated": false
+  },
+  {
+   "h": "f866d586e60018c6",
+   "t_utc": "2026-12-04 18:22:29Z",
+   "t_ist": "2026-12-04 23:52 IST",
+   "img": "frames/235229_092.png",
+   "slot": "23:30",
+   "estimated": false
   }
  ],
  "slots": [
@@ -1065,13 +1092,19 @@
    "time": "23:02",
    "img": "frames/230226_088.png",
    "estimated": false
+  },
+  {
+   "slot": "23:30",
+   "time": "23:32",
+   "img": "frames/233227_090.png",
+   "estimated": false
   }
  ],
  "stats": {
-  "snapshots": 25,
+  "snapshots": 26,
   "decoded_total": 475,
-  "unique_frames": 90,
-  "dupes_dropped": 363
+  "unique_frames": 93,
+  "dupes_dropped": 373
  },
  "blob_shas": [
   "1bc780536b829b7d95f06ba77deed3b222a0cafdad3b81636913be3e51e365c2",
@@ -1098,7 +1131,8 @@
   "8947931c1a374c6118c2db22c0716fe532457dd0d4ec2d20affbaa4258261077",
   "77c9126b48c4773737490b6d34d3164c4982be4be287b610d45befe059b78704",
   "cbf973fdf86b097c10aad40fb246b369c741e7b97a36e8e72ff98d7e8d58c7e7",
-  "0cf042cd9b2fab09c125c54f6433c8522399a42e52e3faa8b6f753e022207da4"
+  "0cf042cd9b2fab09c125c54f6433c8522399a42e52e3faa8b6f753e022207da4",
+  "97d72610291566a2dd1497810ab648e4828ae458fe92b2ed9a00da83ff94cc8b"
  ],
  "ocr_v": 3,
  "ocr": {
@@ -1371,6 +1405,15 @@
   },
   "db6873e266155815": {
    "t_utc": "2026-12-04 17:42:27Z"
+  },
+  "6e066dc56f13a075": {
+   "t_utc": "2026-12-04 18:02:27Z"
+  },
+  "41e73ea18c0278c0": {
+   "t_utc": "2026-12-04 18:12:27Z"
+  },
+  "f866d586e60018c6": {
+   "t_utc": "2026-12-04 18:22:29Z"
   }
  }
 }

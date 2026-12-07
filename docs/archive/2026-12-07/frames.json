@@ -58,7 +58,9 @@
   "d60da6ef7ceab1d7",
   "afe5faaba4631f31",
   "4ff0838dd4362dec",
-  "757cd13042ca9cd8"
+  "757cd13042ca9cd8",
+  "dc4f5cc23fbff60e",
+  "2c2af58a0de4b3ab"
  ],
  "frames": [
   {
@@ -532,6 +534,22 @@
    "img": "frames/121130_058.png",
    "slot": "12:00",
    "estimated": false
+  },
+  {
+   "h": "dc4f5cc23fbff60e",
+   "t_utc": "2026-12-07 06:51:40Z",
+   "t_ist": "2026-12-07 12:21 IST",
+   "img": "frames/122140_059.png",
+   "slot": "12:00",
+   "estimated": false
+  },
+  {
+   "h": "2c2af58a0de4b3ab",
+   "t_utc": "2026-12-07 07:01:57Z",
+   "t_ist": "2026-12-07 12:31 IST",
+   "img": "frames/123157_060.png",
+   "slot": "12:30",
+   "estimated": false
   }
  ],
  "slots": [
@@ -672,13 +690,19 @@
    "time": "12:01",
    "img": "frames/120120_057.png",
    "estimated": false
+  },
+  {
+   "slot": "12:30",
+   "time": "12:31",
+   "img": "frames/123157_060.png",
+   "estimated": false
   }
  ],
  "stats": {
-  "snapshots": 15,
-  "decoded_total": 285,
-  "unique_frames": 59,
-  "dupes_dropped": 196
+  "snapshots": 16,
+  "decoded_total": 304,
+  "unique_frames": 61,
+  "dupes_dropped": 213
  },
  "blob_shas": [
   "3ddc1a70f3e63d3fd9b122616957d93c2c7ed870deb8ed821fdbdc0f663cb60b",
@@ -695,7 +719,8 @@
   "8037492e82bea6cef92696609dc88d848d6b0e03fd0d04973a737a11bbcc3a0b",
   "92673c02505d6665dcfa77fe5c40aa8092577ada7d1f5db56ceeb685fc42ef0b",
   "fc3ee8dceea54e402100baf1e90cd1f79477ff0b99aa7613a82be462c981b7a4",
-  "92d86532b9e0cf9fc9e8c876b3fc915ad355b327bbeb9c102bf76297203e98fd"
+  "92d86532b9e0cf9fc9e8c876b3fc915ad355b327bbeb9c102bf76297203e98fd",
+  "dc3a2c3a75abd335e136a30660ce2a6f67d68e2006f4594b5f80fc4fca842d42"
  ],
  "ocr_v": 3,
  "ocr": {
@@ -875,6 +900,12 @@
   },
   "757cd13042ca9cd8": {
    "t_utc": "2026-12-07 06:41:30Z"
+  },
+  "dc4f5cc23fbff60e": {
+   "t_utc": "2026-12-07 06:51:40Z"
+  },
+  "2c2af58a0de4b3ab": {
+   "t_utc": "2026-12-07 07:01:57Z"
   }
  }
 }

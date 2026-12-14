@@ -1,7 +1,7 @@
 {
  "radar": "KKL_MAXZ (Karaikal)",
  "source": "https://mausam.imd.gov.in/Radar/animation/Converted/KKL_MAXZ.gif",
- "updated_ist": "2026-12-14 22:32 IST",
+ "updated_ist": "2026-12-14 23:32 IST",
  "hours": [
   0,
   1,
@@ -537,9 +537,9 @@
     true,
     true,
     true,
-    false
+    true
    ],
-   "n_frames_hours": 10,
+   "n_frames_hours": 11,
    "frames": [
     {
      "utc": "2026-12-14 08:12:23Z",
@@ -685,6 +685,26 @@
      "utc": "2026-12-14 16:42:23Z",
      "min": 1332.38,
      "t": "22:12"
+    },
+    {
+     "utc": "2026-12-14 16:52:22Z",
+     "min": 1342.37,
+     "t": "22:22"
+    },
+    {
+     "utc": "2026-12-14 17:12:23Z",
+     "min": 1362.38,
+     "t": "22:42"
+    },
+    {
+     "utc": "2026-12-14 17:22:22Z",
+     "min": 1372.37,
+     "t": "22:52"
+    },
+    {
+     "utc": "2026-12-14 17:32:22Z",
+     "min": 1382.37,
+     "t": "23:02"
     }
    ],
    "rows": [
@@ -755,7 +775,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 41.3,
      "spec": [
@@ -832,7 +856,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 36.0,
      "spec": [
@@ -909,7 +937,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 36.0,
      "spec": [
@@ -986,7 +1018,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 36.0,
      "spec": [
@@ -1063,7 +1099,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 36.0,
      "spec": [
@@ -1136,17 +1176,211 @@
        "cat": "no echo (<20 dBZ)"
       },
       {
+       "dbz": 20.0,
+       "color": "#3600a2",
+       "cat": "light (20-30 dBZ)"
+      },
+      {
        "dbz": null,
        "color": null,
        "cat": "no echo (<20 dBZ)"
-      },
-      null
+      }
      ],
      "max": 36.0,
      "spec": [
       [
        0,
        36.0
+      ],
+      [
+       31,
+       20.0
+      ]
+     ]
+    },
+    {
+     "place": "Mullaitivu",
+     "district": "Mullaitivu",
+     "cells": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "dbz": 20.0,
+       "color": "#3600a2",
+       "cat": "light (20-30 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": 28.0,
+       "color": "#006dff",
+       "cat": "light (20-30 dBZ)"
+      },
+      {
+       "dbz": 20.0,
+       "color": "#3600a2",
+       "cat": "light (20-30 dBZ)"
+      }
+     ],
+     "max": 28.0,
+     "spec": [
+      [
+       0,
+       20.0
+      ],
+      [
+       30,
+       22.7
+      ],
+      [
+       31,
+       28.0
+      ],
+      [
+       32,
+       20.0
+      ]
+     ]
+    },
+    {
+     "place": "Vadduvakal",
+     "district": "Mullaitivu",
+     "cells": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "dbz": 20.0,
+       "color": "#3600a2",
+       "cat": "light (20-30 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": 28.0,
+       "color": "#006dff",
+       "cat": "light (20-30 dBZ)"
+      },
+      {
+       "dbz": 20.0,
+       "color": "#3600a2",
+       "cat": "light (20-30 dBZ)"
+      }
+     ],
+     "max": 28.0,
+     "spec": [
+      [
+       0,
+       20.0
+      ],
+      [
+       30,
+       22.7
+      ],
+      [
+       31,
+       28.0
+      ],
+      [
+       32,
+       20.0
       ]
      ]
     },
@@ -1217,7 +1451,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1294,7 +1532,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1371,7 +1613,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1448,7 +1694,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1525,7 +1775,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1602,7 +1856,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1679,7 +1937,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1756,7 +2018,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1833,7 +2099,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1910,7 +2180,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -1987,7 +2261,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2064,7 +2342,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2141,7 +2423,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2218,7 +2504,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2295,7 +2585,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2372,7 +2666,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2449,7 +2747,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2526,7 +2828,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2603,7 +2909,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2680,7 +2990,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2761,7 +3075,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2838,7 +3156,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2915,7 +3237,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -2992,7 +3318,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3069,7 +3399,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3146,7 +3480,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3223,7 +3561,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3304,7 +3646,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3381,7 +3727,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3458,7 +3808,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3535,7 +3889,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3612,7 +3970,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3689,7 +4051,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3766,7 +4132,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3843,7 +4213,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3920,7 +4294,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -3997,7 +4375,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -4074,7 +4456,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -4151,7 +4537,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -4228,7 +4618,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -4305,7 +4699,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -4382,7 +4780,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -4459,7 +4861,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
@@ -4536,13 +4942,110 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 25.3,
      "spec": [
       [
        0,
        25.3
+      ]
+     ]
+    },
+    {
+     "place": "Mulliyawalai",
+     "district": "Mullaitivu",
+     "cells": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+       "dbz": 20.0,
+       "color": "#3600a2",
+       "cat": "light (20-30 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      },
+      {
+       "dbz": 22.7,
+       "color": "#0301c7",
+       "cat": "light (20-30 dBZ)"
+      },
+      {
+       "dbz": 20.0,
+       "color": "#3600a2",
+       "cat": "light (20-30 dBZ)"
+      }
+     ],
+     "max": 22.7,
+     "spec": [
+      [
+       0,
+       20.0
+      ],
+      [
+       30,
+       20.0
+      ],
+      [
+       31,
+       22.7
+      ],
+      [
+       32,
+       20.0
       ]
      ]
     },
@@ -4613,7 +5116,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -4690,7 +5197,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -4767,7 +5278,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -4844,7 +5359,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -4921,7 +5440,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5002,7 +5525,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5079,7 +5606,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5156,7 +5687,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5233,7 +5768,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5310,7 +5849,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5387,161 +5930,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
-     ],
-     "max": 20.0,
-     "spec": [
-      [
-       0,
-       20.0
-      ]
-     ]
-    },
-    {
-     "place": "Mullaitivu",
-     "district": "Mullaitivu",
-     "cells": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      {
-       "dbz": 20.0,
-       "color": "#3600a2",
-       "cat": "light (20-30 dBZ)"
-      },
       {
        "dbz": null,
        "color": null,
        "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      null
-     ],
-     "max": 20.0,
-     "spec": [
-      [
-       0,
-       20.0
-      ]
-     ]
-    },
-    {
-     "place": "Mulliyawalai",
-     "district": "Mullaitivu",
-     "cells": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      {
-       "dbz": 20.0,
-       "color": "#3600a2",
-       "cat": "light (20-30 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      null
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5618,7 +6011,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5695,7 +6092,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5772,84 +6173,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
-     ],
-     "max": 20.0,
-     "spec": [
-      [
-       0,
-       20.0
-      ]
-     ]
-    },
-    {
-     "place": "Vadduvakal",
-     "district": "Mullaitivu",
-     "cells": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      {
-       "dbz": 20.0,
-       "color": "#3600a2",
-       "cat": "light (20-30 dBZ)"
-      },
       {
        "dbz": null,
        "color": null,
        "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      {
-       "dbz": null,
-       "color": null,
-       "cat": "no echo (<20 dBZ)"
-      },
-      null
+      }
      ],
      "max": 20.0,
      "spec": [
@@ -5926,7 +6254,11 @@
        "color": null,
        "cat": "no echo (<20 dBZ)"
       },
-      null
+      {
+       "dbz": null,
+       "color": null,
+       "cat": "no echo (<20 dBZ)"
+      }
      ],
      "max": 20.0,
      "spec": [

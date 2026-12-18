@@ -38,7 +38,10 @@
   "25d69301809903ee",
   "48004e798bbc6351",
   "37933cce8830317a",
-  "ba22eca5367b80b9"
+  "ba22eca5367b80b9",
+  "5b647e94a9daaf8b",
+  "0ad7aa659b572bbb",
+  "f0249fc1ec5db4f7"
  ],
  "frames": [
   {
@@ -352,6 +355,30 @@
    "img": "frames/083223_038.png",
    "slot": "08:30",
    "estimated": false
+  },
+  {
+   "h": "5b647e94a9daaf8b",
+   "t_utc": "2026-12-18 04:12:22Z",
+   "t_ist": "2026-12-18 09:42 IST",
+   "img": "frames/094222_039.png",
+   "slot": "09:30",
+   "estimated": false
+  },
+  {
+   "h": "0ad7aa659b572bbb",
+   "t_utc": "2026-12-18 04:22:22Z",
+   "t_ist": "2026-12-18 09:52 IST",
+   "img": "frames/095222_040.png",
+   "slot": "09:30",
+   "estimated": false
+  },
+  {
+   "h": "f0249fc1ec5db4f7",
+   "t_utc": "2026-12-18 04:32:23Z",
+   "t_ist": "2026-12-18 10:02 IST",
+   "img": "frames/100223_041.png",
+   "slot": "10:00",
+   "estimated": false
   }
  ],
  "slots": [
@@ -462,13 +489,25 @@
    "time": "08:32",
    "img": "frames/083223_038.png",
    "estimated": false
+  },
+  {
+   "slot": "09:30",
+   "time": "09:42",
+   "img": "frames/094222_039.png",
+   "estimated": false
+  },
+  {
+   "slot": "10:00",
+   "time": "10:02",
+   "img": "frames/100223_041.png",
+   "estimated": false
   }
  ],
  "stats": {
-  "snapshots": 12,
-  "decoded_total": 219,
-  "unique_frames": 39,
-  "dupes_dropped": 156
+  "snapshots": 13,
+  "decoded_total": 238,
+  "unique_frames": 42,
+  "dupes_dropped": 172
  },
  "blob_shas": [
   "c5425067be9202c3c3f8b697967f04384b58f3de63c14901ef6037a01846164a",
@@ -482,7 +521,8 @@
   "c741fdb268d05e1e5689991dba89c4a587ddf62ce4148c748ff84a3d99e6a7eb",
   "dbb829bd21ad0a4f2ace027241856b16a7cb12b42258befb25f6136637d50ff1",
   "2e7ffb0905437d86385117a8c9fe8ea2295c6cb26567e009cc9ceec059185740",
-  "a5a28afb9df9339f38f1429333f2d4e59679e647bae1f29eeb6305d99cacbc06"
+  "a5a28afb9df9339f38f1429333f2d4e59679e647bae1f29eeb6305d99cacbc06",
+  "902f3907c774691f632f7444f5f45da11252174001271b73ed0d6fa44bcb1c2f"
  ],
  "ocr_v": 3,
  "ocr": {
@@ -602,6 +642,15 @@
   },
   "ba22eca5367b80b9": {
    "t_utc": "2026-12-18 03:02:23Z"
+  },
+  "5b647e94a9daaf8b": {
+   "t_utc": "2026-12-18 04:12:22Z"
+  },
+  "0ad7aa659b572bbb": {
+   "t_utc": "2026-12-18 04:22:22Z"
+  },
+  "f0249fc1ec5db4f7": {
+   "t_utc": "2026-12-18 04:32:23Z"
   }
  }
 }

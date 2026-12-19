@@ -1,6 +1,7 @@
 {
  "hashes": [
-  "859792f56b9a51b9"
+  "859792f56b9a51b9",
+  "02073739c9741aa6"
  ],
  "frames": [
   {
@@ -10,6 +11,14 @@
    "img": "frames/143225_000.png",
    "slot": "14:30",
    "estimated": false
+  },
+  {
+   "h": "02073739c9741aa6",
+   "t_utc": "2026-12-19 09:42:22Z",
+   "t_ist": "2026-12-19 15:12 IST",
+   "img": "frames/151222_001.png",
+   "slot": "15:00",
+   "estimated": false
   }
  ],
  "slots": [
@@ -18,21 +27,31 @@
    "time": "14:32",
    "img": "frames/143225_000.png",
    "estimated": false
+  },
+  {
+   "slot": "15:00",
+   "time": "15:12",
+   "img": "frames/151222_001.png",
+   "estimated": false
   }
  ],
  "stats": {
-  "snapshots": 1,
-  "decoded_total": 19,
-  "unique_frames": 1,
-  "dupes_dropped": 17
+  "snapshots": 2,
+  "decoded_total": 38,
+  "unique_frames": 2,
+  "dupes_dropped": 34
  },
  "blob_shas": [
-  "43a6e52af5bfe3dfa59266348a6c1fee87937e6a0851a624c25214c4c84380ce"
+  "43a6e52af5bfe3dfa59266348a6c1fee87937e6a0851a624c25214c4c84380ce",
+  "fded26319c251cbdb511325166300703dc154e11d14ad35571613e55cb83e26b"
  ],
  "ocr_v": 3,
  "ocr": {
   "859792f56b9a51b9": {
    "t_utc": "2026-12-19 09:02:25Z"
+  },
+  "02073739c9741aa6": {
+   "t_utc": "2026-12-19 09:42:22Z"
   }
  }
 }

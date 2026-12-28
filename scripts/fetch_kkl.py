@@ -35,6 +35,8 @@ from zoneinfo import ZoneInfo
 import requests
 from PIL import Image
 
+from imd_fetch import get_bytes as imd_get_bytes
+
 URL = "https://mausam.imd.gov.in/Radar/animation/Converted/KKL_MAXZ.gif"
 IST = ZoneInfo("Asia/Kolkata")
 
@@ -53,20 +55,21 @@ def now_ist() -> datetime.datetime:
     return datetime.datetime.now(datetime.timezone.utc).astimezone(IST)
 
 
+def _validate_gif(r: requests.Response) -> None:
+    ct = r.headers.get("Content-Type", "")
+    if "gif" not in ct.lower() and r.content[:6] not in (b"GIF87a", b"GIF89a"):
+        raise ValueError(f"Unexpected content type/body: {ct}")
+    if len(r.content) < 50_000:
+        raise ValueError(f"Suspiciously small GIF: {len(r.content)} bytes")
+    if r.content[:6] not in (b"GIF87a", b"GIF89a"):
+        raise ValueError("Body is not a GIF")
+
+
 def download(retries: int = 3) -> bytes:
     last_err = None
     for i in range(retries):
         try:
-            r = requests.get(URL, headers=HEADERS, timeout=60)
-            r.raise_for_status()
-            ct = r.headers.get("Content-Type", "")
-            if "gif" not in ct.lower() and not r.content[:6] in (b"GIF87a", b"GIF89a"):
-                raise ValueError(f"Unexpected content type/body: {ct}")
-            if len(r.content) < 50_000:
-                raise ValueError(f"Suspiciously small GIF: {len(r.content)} bytes")
-            if r.content[:6] not in (b"GIF87a", b"GIF89a"):
-                raise ValueError("Body is not a GIF")
-            return r.content
+            return imd_get_bytes(URL, HEADERS, validate=_validate_gif)
         except Exception as e:  # noqa: BLE001
             last_err = e
             print(f"download attempt {i+1}/{retries} failed: {e}", file=sys.stderr)

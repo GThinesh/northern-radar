@@ -2,3 +2,4 @@ requests>=2.31
 Pillow>=10.0
 numpy>=1.26  # kkl_db.py radar geometry + echo segmentation
 pytesseract>=0.3  # optional: OCR of clock overlay (needs tesseract-ocr binary)
+PySocks>=1.7  # lets requests use sock4/sock5 Indian proxies (imd_fetch.py)

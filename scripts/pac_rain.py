@@ -30,6 +30,8 @@ import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from imd_fetch import get_bytes as imd_get_bytes
+
 IST = ZoneInfo("Asia/Kolkata")
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -86,20 +88,18 @@ def mm_to_color(mm: float | None) -> str | None:
     return best[1]
 
 
-def download_pac(retries: int = 3) -> bytes:
-    import requests
+def _validate_pac(r) -> None:
+    if r.content[:6] not in (b"GIF87a", b"GIF89a", b"\x89PNG\r\n"):
+        raise ValueError("PAC body is not an image")
+    if len(r.content) < 20_000:
+        raise ValueError(f"suspiciously small PAC: {len(r.content)}")
 
+
+def download_pac(retries: int = 3) -> bytes:
     last_err = None
     for i in range(retries):
         try:
-            r = requests.get(PAC_URL, headers=HEADERS, timeout=60)
-            r.raise_for_status()
-            if r.content[:6] not in (b"GIF87a", b"GIF89a",
-                                     b"\x89PNG\r\n"):
-                raise ValueError("PAC body is not an image")
-            if len(r.content) < 20_000:
-                raise ValueError(f"suspiciously small PAC: {len(r.content)}")
-            return r.content
+            return imd_get_bytes(PAC_URL, HEADERS, validate=_validate_pac)
         except Exception as e:  # noqa: BLE001
             last_err = e
             print(f"pac download attempt {i + 1}/{retries} failed: {e}",

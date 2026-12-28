@@ -31,6 +31,15 @@ jobs:
       - name: Install Tesseract OCR (free, for clock-overlay reading)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
 
+      - name: Restore last-working IMD route cache
+        uses: actions/cache@v4
+        with:
+          # Remembers the last successful proxy (or "direct") so the next
+          # run tries it first before priority/discovered proxy lists.
+          path: .cache/imd_last_proxy
+          key: imd-proxy-${{ github.run_id }}
+          restore-keys: imd-proxy-
+
       - name: Fetch KKL snapshot + rebuild daily
         run: python scripts/fetch_kkl.py
 

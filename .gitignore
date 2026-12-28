@@ -11,6 +11,9 @@ data/kkl.db-wal
 data/kkl.db-shm
 data/kkl.db-journal
 
+# Local cache (IMD last-working proxy route; persisted in CI via actions/cache)
+.cache/
+
 # OS
 .DS_Store
 

@@ -45,6 +45,7 @@ python -m http.server -d docs 8000      # view at http://localhost:8000/?date=YY
 
 ## Notes / limits
 
+- IMD's `mausam.imd.gov.in` is geo-blocked outside India, and GitHub-hosted runners are US-based. `scripts/imd_fetch.py` tries the last successful route cached at `.cache/imd_last_proxy` (restored/saved via `actions/cache`), then the direct download, then the curated known-good proxies in `scripts/india_proxies.txt`, then falls back to racing free Indian proxies from public lists (`proxifly`, `proxyscrape`, `geonode`), returning the first valid GIF. The proxy lists are best-effort; if they dry up, the fallback fails and the step errors. `requirements.txt` includes `PySocks` for socks proxies.
 - GitHub Actions cron can lag 5–15 min and pauses after 60 days of repo inactivity — any commit re-enables; `workflow_dispatch` stays for manual/backfill runs.
 - Estimated times: frames Tesseract can't read are marked `estimated` (amber dot in the gallery) and interpolated — treat slot times as ±10 min in that case.
 - Repo size: no pruning is done, so `docs/archive` grows ~10-20M/day (full-resolution PNGs). Raw GIFs are never committed — only extracted PNG frames — so growth is far slower than committing GIFs, but watch size. Git history keeps every committed blob. If the clone gets heavy, squash history, e.g.:

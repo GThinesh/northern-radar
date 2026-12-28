@@ -152,6 +152,28 @@ class TestFromImage(unittest.TestCase):
         self.assertEqual(r.category, "very heavy (>50 dBZ)")
 
 
+# Ring-label slot centers in crop coordinates (full y = crop y + 200).
+RING_LABELS = [(80, 155), (80, 364), (260, 51), (260, 468),
+               (440, 155), (440, 364)]
+
+
+def frame_with_ring_labels(skip=(), wide=(), partial=()) -> Image.Image:
+    """880x720 frame with synthetic orange '200' labels at the six slots."""
+    im = Image.new("RGB", (880, 720), (0, 0, 0))
+    px = im.load()
+    orange = (255, 140, 0)
+    for i, (cx, cy) in enumerate(RING_LABELS):
+        if i in skip:
+            continue
+        xr = range(cx - 20, cx + 21) if i in wide else range(cx - 9, cx + 10)
+        for x in xr:
+            for y in range(cy - 4, cy + 5):
+                if i in partial and cx <= x <= cx + 6:
+                    continue
+                px[x, y + 200] = orange
+    return im
+
+
 class TestCalibrate(unittest.TestCase):
     def test_blank_uses_fallback(self):
         im = Image.new("RGB", (880, 720), (0, 0, 0))
@@ -163,6 +185,45 @@ class TestCalibrate(unittest.TestCase):
         im = Image.new("RGB", (880, 720), (0, 0, 0))
         with self.assertRaises(ValueError):
             calibrate(im, fallback=None)
+
+    def test_labels_only_gives_expected_center_and_scale(self):
+        g = calibrate(frame_with_ring_labels())
+        self.assertEqual(g.method, "ring-labels")
+        self.assertAlmostEqual(g.cx, 260.0, delta=0.5)
+        self.assertAlmostEqual(g.cy, 259.5, delta=0.5)
+        self.assertAlmostEqual(g.km_per_px, 200.0 / 208.3, delta=0.01)
+
+    def test_extra_orange_echo_blob_is_ignored(self):
+        im = frame_with_ring_labels()
+        px = im.load()
+        for x in range(250, 270):
+            for y in range(254, 274):
+                px[x, y + 200] = (255, 140, 0)
+        g = calibrate(im)
+        self.assertEqual(g.method, "ring-labels")
+        self.assertAlmostEqual(g.cx, 260.0, delta=0.5)
+        self.assertAlmostEqual(g.cy, 259.5, delta=0.5)
+
+    def test_echo_merged_into_one_label_is_rejected(self):
+        g = calibrate(frame_with_ring_labels(wide=(0,)))
+        self.assertEqual(g.method, "ring-labels")
+        self.assertAlmostEqual(g.cx, 260.0, delta=0.5)
+        self.assertAlmostEqual(g.cy, 259.5, delta=0.5)
+        self.assertAlmostEqual(g.km_per_px, 200.0 / 208.3, delta=0.01)
+
+    def test_partially_occluded_label_uses_bbox_center(self):
+        # Middle of label 0 is overwritten (pixel centroid would drift
+        # right, bbox stays 19x9 so the bbox center is still accurate).
+        g = calibrate(frame_with_ring_labels(partial=(0,)))
+        self.assertEqual(g.method, "ring-labels")
+        self.assertAlmostEqual(g.cx, 260.0, delta=0.5)
+        self.assertAlmostEqual(g.cy, 259.5, delta=0.5)
+
+    def test_too_few_labels_uses_fallback(self):
+        g = calibrate(frame_with_ring_labels(skip=(2, 3, 4, 5)),
+                      fallback=(1.0, 2.0, 3.0))
+        self.assertEqual(g.method, "ring-labels-fallback")
+        self.assertEqual((g.cx, g.cy, g.km_per_px), (1.0, 2.0, 3.0))
 
 
 if __name__ == "__main__":

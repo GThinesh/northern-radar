@@ -149,21 +149,22 @@ def latlon_to_km(lat, lon, lat0, lon0) -> tuple[float, float]:
 NOMINAL_CX, NOMINAL_CY, NOMINAL_KM_PER_PX = 259.70, 259.38, 0.9614
 
 
-def calibrate(im: Image.Image, fallback: tuple[float, float, float] | None = None):
-    """Fit PPI center + km/px from the six orange 200km labels.
+# The six orange "200" tags sit on a fixed hexagon: angles below (screen
+# coordinates, y down) at 200 km / (nominal 0.96 km/px) from crop center.
+_LABEL_SLOT_ANGLES = (-150.0, -90.0, -30.0, 30.0, 90.0, 150.0)
+_LABEL_NOMINAL_KM_PER_PX = 0.96
+_LABEL_SLOT_TOL_PX = 12.0
 
-    Returns a FrameGeom. The radar draws a 200 km range ring with six
-    orange "200" tags around it. Orange pixels are thresholded, grouped
-    into clusters, and averaged into tag centers. Their centroid is the
-    radar center and their mean radius is 200 km, which sets the ground
-    scale. Heavy echoes can bury a label; then reuse the caller-supplied
-    fallback geometry instead of failing the run.
+
+def _label_like_centers(A) -> list[tuple[float, float]]:
+    """Bbox centers of ring-label clusters that look like the '200' tags.
+
+    Real labels are ~18x9 px. Echo blobs are bigger or differently shaped,
+    and echoes touching a label make the cluster wider; both are dropped.
+    Bbox center (not pixel centroid) keeps the position accurate when an
+    echo overwrites part of a label.
     """
     import numpy as np
-    W, H = im.size
-    x0, y0 = 0, int(round(H * 200 / 720))
-    x1, y1 = int(round(W * 519 / 880)), int(round(H * 719 / 720))
-    A = np.array(im.crop((x0, y0, x1, y1)).convert("RGB")).astype(np.int16)
     R, G, B = A[:, :, 0], A[:, :, 1], A[:, :, 2]
     ys, xs = np.where((R > 200) & (G > 100) & (G < 200) & (B < 100))
     clusters: list[list[tuple[int, int]]] = []
@@ -176,17 +177,83 @@ def calibrate(im: Image.Image, fallback: tuple[float, float, float] | None = Non
                 break
         else:
             clusters.append([(x, y)])
-    centers = [(sum(p[0] for p in c) / len(c), sum(p[1] for p in c) / len(c))
-               for c in clusters if len(c) >= 50]
-    if len(centers) == 6:
-        cx = sum(c[0] for c in centers) / len(centers)
-        cy = sum(c[1] for c in centers) / len(centers)
-        r200 = sum(math.hypot(x - cx, y - cy) for x, y in centers) / len(centers)
-        return FrameGeom(x0, y0, x1, y1, cx, cy, 200.0 / r200, "ring-labels")
+    labels = []
+    for c in clusters:
+        if len(c) < 50:
+            continue
+        cx = [p[0] for p in c]
+        cy = [p[1] for p in c]
+        w = max(cx) - min(cx) + 1
+        h = max(cy) - min(cy) + 1
+        if abs(w - 18) > 3 or abs(h - 9) > 2:
+            continue
+        labels.append(((min(cx) + max(cx)) / 2.0,
+                       (min(cy) + max(cy)) / 2.0))
+    return labels
+
+
+def _fit_ring_labels(points: list[tuple[float, float]],
+                     ) -> tuple[float, float, float] | None:
+    """Least-squares circle through selected label centers, outlier-trimmed."""
+    import numpy as np
+    pts = list(points)
+    while len(pts) >= 3:
+        arr = np.array([[2 * x, 2 * y, 1.0] for x, y in pts], float)
+        b = np.array([x * x + y * y for x, y in pts], float)
+        if np.linalg.matrix_rank(arr) < 3:
+            return None
+        sol, *_ = np.linalg.lstsq(arr, b, rcond=None)
+        cx, cy = float(sol[0]), float(sol[1])
+        r2 = float(sol[2]) + cx * cx + cy * cy
+        if r2 <= 0:
+            return None
+        r = math.sqrt(r2)
+        res = [abs(math.hypot(x - cx, y - cy) - r) for x, y in pts]
+        if len(pts) > 3 and max(res) > 1.0:
+            pts.pop(res.index(max(res)))
+            continue
+        if max(res) <= 1.5 and 180.0 <= r <= 240.0:
+            return cx, cy, r
+        return None
+    return None
+
+
+def calibrate(im: Image.Image, fallback: tuple[float, float, float] | None = None):
+    """Fit PPI center + km/px from the six orange 200km labels.
+
+    Returns a FrameGeom. The radar draws a 200 km range ring with six
+    orange "200" tags around it on a fixed hexagon. Only label-shaped
+    clusters near the six expected slots are used (orange echoes are
+    ignored, as are clusters an echo has merged into). A least-squares
+    circle through the clean labels gives the radar center and the ground
+    scale. If fewer than 3 clean labels survive, reuse the caller-supplied
+    fallback geometry instead of failing the run.
+    """
+    import numpy as np
+    W, H = im.size
+    x0, y0 = 0, int(round(H * 200 / 720))
+    x1, y1 = int(round(W * 519 / 880)), int(round(H * 719 / 720))
+    A = np.array(im.crop((x0, y0, x1, y1)).convert("RGB")).astype(np.int16)
+    labels = _label_like_centers(A)
+    pw, ph = x1 - x0, y1 - y0
+    nom_cx, nom_cy = pw / 2.0, ph / 2.0
+    nom_r = 200.0 / _LABEL_NOMINAL_KM_PER_PX
+    selected: list[tuple[float, float]] = []
+    for ang in _LABEL_SLOT_ANGLES:
+        ex = nom_cx + nom_r * math.cos(math.radians(ang))
+        ey = nom_cy + nom_r * math.sin(math.radians(ang))
+        cand = min(labels, key=lambda t: math.hypot(t[0] - ex, t[1] - ey),
+                   default=None)
+        if cand is not None and math.hypot(cand[0] - ex, cand[1] - ey) <= _LABEL_SLOT_TOL_PX:
+            selected.append(cand)
+    fit = _fit_ring_labels(selected) if len(selected) >= 3 else None
+    if fit is not None:
+        cx, cy, r = fit
+        return FrameGeom(x0, y0, x1, y1, cx, cy, 200.0 / r, "ring-labels")
     if fallback is None:
-        raise ValueError(f"only {len(centers)} of 6 '200' labels visible "
+        raise ValueError(f"only {len(selected)} of 6 '200' labels visible "
                          "and no fallback geometry available")
-    print(f"warn: only {len(centers)}/6 ring labels visible, "
+    print(f"warn: only {len(selected)}/6 ring labels visible, "
           f"reusing fallback geometry {fallback}")
     fb_cx, fb_cy, fb_km = fallback
     return FrameGeom(x0, y0, x1, y1, fb_cx, fb_cy, fb_km,
